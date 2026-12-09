@@ -788,6 +788,33 @@ a {
   font-weight: 600;
 }
 
+.award-photo {
+  margin: 1rem 0 0;
+}
+
+.award-photo a {
+  display: block;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.award-photo a:focus-visible {
+  outline: 3px solid var(--accent-primary);
+  outline-offset: 4px;
+}
+
+.award-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.award-photo figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
+
 /* Lesson Plans Section */
 .lessons-section {
   background: var(--bg-surface);

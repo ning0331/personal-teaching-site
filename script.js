@@ -7,6 +7,8 @@ const AWARDS_DATA = [
     competition: "第六屆文文盃-晶創未來悅讀AI半導體全國科普聯賽",
     prize: "銀獎",
     work: "半導體行動誌",
+    image: "assets/wenwen-cup-2026-silver-award.jpg",
+    imageAlt: "第六屆文文盃半導體 IC 科普國中組銀獎頒獎合照",
     students: "施竣凱、黃品豪",
     advisor: "甯怡翔"
   },
@@ -275,6 +277,14 @@ function renderAwards() {
             <span><strong>學生：</strong>${award.students}</span>
             <span><strong>指導教師：</strong>${award.advisor}</span>
           </div>
+          ${award.image ? `
+            <figure class="award-photo">
+              <a href="${award.image}" target="_blank" rel="noopener noreferrer" aria-label="開啟完整頒獎合照（新分頁）">
+                <img src="${award.image}" alt="${award.imageAlt}" loading="lazy" decoding="async" width="6723" height="4482">
+              </a>
+              <figcaption>文文盃國中組銀獎頒獎合照｜點擊查看大圖</figcaption>
+            </figure>
+          ` : ""}
         </div>
       </article>
     `
