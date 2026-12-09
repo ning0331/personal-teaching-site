@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="甯怡翔老師個人教學網站｜跨領域探究課程、數位融入教學、得獎經歷與公開授權教案分享。">
+  <title>甯怡翔 老師｜跨領域數位教學檔案</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳至主要內容</a>
+
+  <!-- 頂部導覽列 -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="甯怡翔 老師教學檔案首頁">
+        <span class="brand-mark" aria-hidden="true">甯</span>
+        <span class="brand-text">
+          <span class="brand-name">甯怡翔 老師</span>
+          <span class="brand-sub">Teaching Portfolio</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="主要導覽">
+        <a href="#hero" class="nav-link active">首頁</a>
+        <a href="#philosophy" class="nav-link">教學理念</a>
+        <a href="#awards" class="nav-link">得獎經歷</a>
+        <a href="#lessons" class="nav-link">精選教案</a>
+        <a href="#resources" class="nav-link nav-cta">資源分享</a>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menuToggle"
+        aria-expanded="false"
+        aria-controls="mobileNav"
+        aria-label="開啟導覽選單"
+      >
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+      </button>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#hero" class="mobile-link">首頁</a>
+        <a href="#philosophy" class="mobile-link">教學理念</a>
+        <a href="#awards" class="mobile-link">得獎經歷</a>
+        <a href="#lessons" class="mobile-link">精選教案</a>
+        <a href="#resources" class="mobile-link mobile-cta">資源分享</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 首頁橫幅 Hero Banner -->
+    <section class="hero" id="hero">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>大溪科技中心指導教師・資訊與生活科技實作</span>
+          </div>
+
+          <h1 class="hero-title">
+            把教室變成<span class="highlight-underline">探索真實世界</span>的實驗場
+          </h1>
+
+          <p class="hero-description">
+            我是甯怡翔，長期於大溪科技中心推動資訊科技與生活科技創意實作課程，結合 AI 半導體科普、智慧感測專題與問題導向學習，陪伴學生從構想到動手實作，並在全國與市級競賽中屢創佳績。
+          </p>
+
+          <div class="hero-actions">
+            <a href="#lessons" class="btn btn-primary">
+              <span>探索精選教案</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="#awards" class="btn btn-secondary">查看得獎紀錄</a>
+          </div>
+
+          <dl class="hero-metrics" aria-label="教學成果統計">
+            <div class="metric-item">
+              <dt>歷年指導獲獎</dt>
+              <dd><span class="metric-num">11</span><span class="metric-unit">項</span></dd>
+            </div>
+            <div class="metric-item">
+              <dt>深耕學年度</dt>
+              <dd><span class="metric-num">109–115</span><span class="metric-unit">學年</span></dd>
+            </div>
+            <div class="metric-item">
+              <dt>精選教案模組</dt>
+              <dd><span class="metric-num">4</span><span class="metric-unit">份</span></dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual">
+          <div class="visual-card">
+            <div class="visual-card-header">
+              <span class="status-chip">
+                <span class="chip-dot" aria-hidden="true"></span>
+                大溪科技中心歷年指導獲獎
+              </span>
+              <span class="year-tag">109–115 學年度</span>
+            </div>
+
+            <!-- 原創向量教學意象插圖 -->
+            <div class="illustration-frame" aria-hidden="true">
+              <svg viewBox="0 0 420 300" fill="none" xmlns="http://www.w3.org/2000/svg" class="hero-svg">
+                <defs>
+                  <linearGradient id="cardGrad" x1="0" y1="0" x2="420" y2="300" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#FFF7F2"/>
+                    <stop offset="100%" stop-color="#EEF6F5"/>
+                  </linearGradient>
+                  <linearGradient id="accentGrad" x1="70" y1="60" x2="340" y2="240" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#C85A32"/>
+                    <stop offset="100%" stop-color="#E38B5B"/>
+                  </linearGradient>
+                </defs>
+                <rect width="420" height="300" rx="20" fill="url(#cardGrad)"/>
+                <circle cx="335" cy="70" r="46" fill="#FCE5D8"/>
+                <circle cx="90" cy="240" r="60" fill="#DCEEEB"/>
+
+                <!-- 幾何黑板 / 數位白板 -->
+                <rect x="64" y="48" width="292" height="176" rx="14" fill="#17202A"/>
+                <rect x="76" y="60" width="268" height="152" rx="8" fill="#1F2B38"/>
+
+                <!-- 課程心智圖線條 -->
+                <path d="M126 136C154 136 164 104 196 104" stroke="#4DB6AC" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M126 136C154 136 164 166 196 166" stroke="#E38B5B" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M244 104H286" stroke="#4DB6AC" stroke-width="2.5" stroke-dasharray="4 4" stroke-linecap="round"/>
+                <path d="M244 166H286" stroke="#E38B5B" stroke-width="2.5" stroke-dasharray="4 4" stroke-linecap="round"/>
+
+                <circle cx="114" cy="136" r="18" fill="url(#accentGrad)"/>
+                <text x="114" y="140" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="700">核心</text>
+
+                <rect x="196" y="88" width="54" height="32" rx="8" fill="#274E4D" stroke="#4DB6AC" stroke-width="1.5"/>
+                <text x="223" y="108" text-anchor="middle" fill="#E0F2F1" font-size="11" font-weight="600">探究</text>
+
+                <rect x="196" y="150" width="54" height="32" rx="8" fill="#3E2A23" stroke="#E38B5B" stroke-width="1.5"/>
+                <text x="223" y="170" text-anchor="middle" fill="#FFE8DC" font-size="11" font-weight="600">實作</text>
+
+                <rect x="284" y="92" width="44" height="24" rx="6" fill="#2C3E50"/>
+                <rect x="284" y="154" width="44" height="24" rx="6" fill="#2C3E50"/>
+
+                <!-- 書本與筆記意象 -->
+                <rect x="88" y="238" width="112" height="26" rx="6" fill="#FFFFFF" stroke="#E5E0D8" stroke-width="1.5"/>
+                <rect x="98" y="247" width="44" height="8" rx="4" fill="#C85A32" opacity="0.8"/>
+                <rect x="150" y="247" width="38" height="8" rx="4" fill="#CBD5E1"/>
+
+                <rect x="214" y="238" width="118" height="26" rx="6" fill="#FFFFFF" stroke="#E5E0D8" stroke-width="1.5"/>
+                <circle cx="230" cy="251" r="6" fill="#1F6E6C"/>
+                <rect x="244" y="247" width="74" height="8" rx="4" fill="#94A3B8"/>
+              </svg>
+            </div>
+
+            <div class="visual-highlights">
+              <a href="#awards" class="mini-highlight">
+                <span class="mini-label">115 學年度最新榮譽</span>
+                <strong class="mini-title">文文盃 AI 半導體全國科普聯賽・銀獎</strong>
+              </a>
+              <a href="#lessons" class="mini-highlight">
+                <span class="mini-label">精選跨領域教案</span>
+                <strong class="mini-title">電切繪馬（雷切跨領域實作）</strong>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 教學理念 -->
+    <section class="section philosophy-section" id="philosophy">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Teaching Philosophy</span>
+          <h2 class="section-title">以學生為中心的三大教學核心</h2>
+          <p class="section-desc">
+            好的課程不是把標準答案填滿黑板，而是設計一個值得思考的好問題，讓每個孩子都能找到切入點。
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card reveal">
+            <div class="pillar-icon icon-terracotta" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M12 3V5M12 19V21M4.22 4.22L5.64 5.64M18.36 18.36L19.78 19.78M3 12H5M19 12H21M4.22 19.78L5.64 18.36M18.36 5.64L19.78 4.22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </div>
+            <h3>真實情境與探究提問</h3>
+            <p>
+              從校園周邊的環境議題、老街變遷與媒體識讀出發，透過「發現問題—資料判讀—觀點辯證」三步驟，建立主動思考的習慣。
+            </p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-icon icon-teal" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="4" width="18" height="13" rx="2.5" stroke="currentColor" stroke-width="2"/>
+                <path d="M8 20H16M12 17V20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>數位工具適性融入</h3>
+            <p>
+              善用 GIS 地圖、Padlet 協作牆、生成式 AI 查核練習與互動簡報，讓科技成為促進討論深度與表達創意的鷹架，而非炫技。
+            </p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="pillar-icon icon-slate" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M9 11L11.5 13.5L16 8.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <rect x="4" y="4" width="16" height="16" rx="3" stroke="currentColor" stroke-width="2"/>
+              </svg>
+            </div>
+            <h3>多元且具溫度的評量</h3>
+            <p>
+              設計明確的評量規準（Rubrics）與同儕互評機制，兼顧口語發表、田野筆記與專題策展，讓不同特質的學生都能被看見。
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 得獎經歷 -->
+    <section class="section awards-section" id="awards">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-kicker">Awards &amp; Honors</span>
+            <h2 class="section-title">大溪科技中心歷年競賽得獎名單</h2>
+            <p class="section-desc">
+              指導教師：甯怡翔｜記錄 109 至 115 學年度指導學生參與全國及桃園市科技教育、生科創作與 AI 科普競賽之實作成果。
+            </p>
+          </div>
+          <div class="filter-pills" role="group" aria-label="篩選得獎層級">
+            <button type="button" class="pill-btn active" data-award-filter="all">全部 (11)</button>
+            <button type="button" class="pill-btn" data-award-filter="national">全國／決賽</button>
+            <button type="button" class="pill-btn" data-award-filter="regional">桃園市賽</button>
+          </div>
+        </div>
+
+        <div class="awards-layout">
+          <aside class="award-spotlight reveal" aria-label="代表性獎項焦點">
+            <span class="spotlight-badge">115 學年度代表榮譽</span>
+            <p class="spotlight-year">115 學年度</p>
+            <h3>第六屆文文盃-晶創未來悅讀AI半導體全國科普聯賽・銀獎</h3>
+            <p class="spotlight-org">大溪科技中心｜指導教師：甯怡翔</p>
+            <p class="spotlight-summary">
+              指導學生施竣凱、黃品豪以作品「半導體行動誌」參賽，將半導體原理與 AI 閱讀素養轉化為科普行動誌，於全國科普聯賽榮獲銀獎肯定。
+            </p>
+            <ul class="spotlight-tags">
+              <li>作品：半導體行動誌</li>
+              <li>學生：施竣凱、黃品豪</li>
+              <li>全國賽銀獎</li>
+            </ul>
+          </aside>
+
+          <div class="awards-timeline" id="awardsList">
+            <!-- 由 script.js 動態渲染 -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 精選教案 -->
+    <section class="section lessons-section" id="lessons">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Lesson Plans</span>
+          <h2 class="section-title">公開教案與課程模組</h2>
+          <p class="section-desc">
+            收錄大溪國中與桃園市大溪自造教育及科技中心實作課程設計，點擊卡片可查看學習目標、課程綱要對應、各節教學流程與評量方式。
+          </p>
+        </div>
+
+        <div class="lessons-toolbar">
+          <div class="filter-pills" role="group" aria-label="篩選教案分類" id="lessonFilters">
+            <button type="button" class="pill-btn active" data-category="all">全部教案 (4)</button>
+            <button type="button" class="pill-btn" data-category="跨領域專題">跨領域專題</button>
+            <button type="button" class="pill-btn" data-category="數位表達">數位表達</button>
+            <button type="button" class="pill-btn" data-category="運算思維">運算思維</button>
+            <button type="button" class="pill-btn" data-category="物聯網實作">物聯網實作</button>
+          </div>
+
+          <label class="search-box" aria-label="搜尋教案關鍵字">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/>
+              <path d="M20 20L16.65 16.65" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            <input
+              type="search"
+              id="lessonSearch"
+              placeholder="搜尋主題、年級或關鍵字（例如：繪馬、Canva、桌遊、Webbit）"
+            >
+          </label>
+        </div>
+
+        <div class="lessons-grid" id="lessonsGrid" aria-live="polite">
+          <!-- 由 script.js 動態渲染 -->
+        </div>
+
+        <div class="empty-state" id="lessonsEmpty" hidden>
+          <p>找不到符合條件的教案，請嘗試切換分類或清除搜尋關鍵字。</p>
+          <button type="button" class="btn btn-secondary" id="resetLessonFilters">重設篩選條件</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 資源分享 -->
+    <section class="section resources-section" id="resources">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Tech Resources</span>
+          <h2 class="section-title">重要科技資源分享</h2>
+          <p class="section-desc">
+            精選資訊科技課堂與競賽培訓常用的 AI 工具、各科技中心研習資訊及線上解題／無人機平台，點擊即可前往或複製網址分享給師生使用。
+          </p>
+        </div>
+
+        <div class="resources-grid" id="resourcesGrid">
+          <!-- 由 script.js 動態渲染 -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 頁尾 -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand">© 2026 甯怡翔 老師｜跨領域數位教學檔案</p>
+      <div class="footer-links">
+        <a href="#hero">回到頂部</a>
+        <a href="#awards">得獎經歷</a>
+        <a href="#lessons">精選教案</a>
+        <a href="#resources">資源分享</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 教案詳情彈窗 Modal -->
+  <div class="modal-backdrop" id="lessonModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <div class="modal-badges" id="modalBadges"></div>
+          <h3 id="modalTitle" class="modal-title"></h3>
+        </div>
+        <button type="button" class="modal-close" id="closeModalBtn" aria-label="關閉教案視窗">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body" id="modalBody">
+        <!-- 由 script.js 動態填入 -->
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" id="copyOutlineBtn">複製教案大綱</button>
+        <button type="button" class="btn btn-primary" id="modalDoneBtn">完成瀏覽</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 提示訊息 Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
