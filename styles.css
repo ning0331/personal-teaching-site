@@ -548,7 +548,7 @@ a {
 }
 
 /* Philosophy Section */
-.philosophy-section {
+.calendar-section {
   background: var(--bg-surface);
   border-block: 1px solid var(--border-subtle);
 }
@@ -786,6 +786,26 @@ a {
 .award-details span strong {
   color: var(--text-primary);
   font-weight: 600;
+}
+
+.calendar-frame {
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  background: #fff;
+}
+
+.calendar-frame iframe {
+  display: block;
+  width: 100%;
+  height: 680px;
+  border: 0;
+}
+
+@media (max-width: 600px) {
+  .calendar-frame iframe {
+    height: 560px;
+  }
 }
 
 .award-photo {
